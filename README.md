@@ -1,9 +1,9 @@
 # rss-mcp-server-by-cdata
 CData's Model Context Protocol (MCP) Server for RSS
 
-:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for RSS (beta)](https://www.cdata.com/download/download.aspx?sku=RRZM-V&type=beta). 
+:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for RSS](https://www.cdata.com/drivers/rss/download/mcp/). 
 ## Purpose
-We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data RSS supported by the [CData JDBC Driver for RSS](https://www.cdata.com/drivers/rss/jdbc).
+We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data RSS supported by the [CData JDBC Driver for RSS](https://www.cdata.com/drivers/rss/jdbc/).
 
 CData JDBC Driver connects to RSS by exposing them as relational SQL models.
 
@@ -20,7 +20,7 @@ This server wraps that driver and makes RSS data available through a simple MCP 
       mvn clean install
       ``` 
       This creates the JAR file: CDataMCP-jar-with-dependencies.jar
-2. Download and install the CData JDBC Driver for {source}: [https://www.cdata.com/drivers/rss/download/jdbc](https://www.cdata.com/drivers/rss/download/jdbc)
+2. Download and install the CData JDBC Driver for {source}: [https://www.cdata.com/drivers/rss/download/jdbc](https://www.cdata.com/drivers/rss/download/jdbc/)
 3. License the CData JDBC Driver:
     * Navigate to the `lib` folder in the installation directory, typically:
         * (Windows) `C:\Program Files\CData\CData JDBC Driver for RSS\`
