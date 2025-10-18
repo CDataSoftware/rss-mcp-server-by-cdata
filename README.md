@@ -1,7 +1,7 @@
 # rss-mcp-server-by-cdata
 CData's Model Context Protocol (MCP) Server for RSS
 
-:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for RSS](https://www.cdata.com/drivers/rss/download/mcp/). 
+:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our [CData MCP Server for RSS](https://www.cdata.com/drivers/rss/download/mcp/). 
 ## Purpose
 We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data RSS supported by the [CData JDBC Driver for RSS](https://www.cdata.com/drivers/rss/jdbc/).
 
